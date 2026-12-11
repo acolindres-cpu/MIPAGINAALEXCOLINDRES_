@@ -1,0 +1,84 @@
+/* Body aplica estos estilos a toda la pagina */
+body {
+    background-color: whitesmoke; /* color de fondo */
+    font-family: Arial, sans-serif; /* fuente */
+    color: #222222; /* color del texto */
+}
+
+/* Color cambia el texto del titulo principal 
+margin-top agrega espacio superior */
+h1 {
+    color: navy;
+    margin-top: 24px;
+}
+
+/* el punto indica que seleccionamos una clase 
+.box aplica estilos al div con la clase box */
+.box {
+    background-color: aliceblue; /* color de fondo */
+    border: 2px solid navy; /* borde */
+    padding: 16px; /* espacio interno */
+    margin-bottom: 24px; /* Espacio inferior */
+}
+
+/* Esta clase resalta las palabras que estan dentro del span */
+.destacado {
+    color: darkred; /* color de texto */
+    font-weight: bold; /* negrita */
+}
+
+/* Deja espacio despues de cada seccion */
+section {
+    margin-bottom: 32px; /* Espacio inferior */
+}
+
+/* Display: block coloca cada imagen en su propia linea
+max-width limita el tamaño de la imagen
+height: auto mantiene la proporcion de la imagen */
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 12px;
+}
+
+/* =========== REDES SOCIALES =========== */
+
+/* Chicos, seleccionamos todos los enlaces que se
+encuentran dentro de la clase redes-sociales */
+
+.redes-sociales a {
+    color: white; /* Color inicial de los iconos */
+    font-size: 28px; /* Tamaño de los iconos */
+    text-decoration: none; /* Elimina el subrayado */
+    transition: 0.3s; /* Hace que el cambio sea suave */
+}
+
+/* Hover permite cambiar la apariencia de un elemento
+cuando pasamos el cursor sobre él */
+
+/* Instagram */
+.instagram:hover {
+    color: #E1306C;
+}
+
+/* TikTok */
+.tiktok:hover {
+    color: #25F4EE;
+}
+
+/* Facebook */
+.facebook:hover {
+    color: #1877F2;
+}
+
+/* YouTube */
+.youtube:hover {
+    color: #FF0000;
+}
+
+/* WhatsApp */
+.whatsapp:hover {
+    color: #25D366;
+}
+
